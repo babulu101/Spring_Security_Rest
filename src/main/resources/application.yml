@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: Spring_Security_First_Proj
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/college
+    username: root
+    password: Babul123
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # (create, create-drop, update, validate, none)
+    show-sql: true       # show SQL in console
+    properties:
+      hibernate:
+        format_sql: true # pretty print SQL
